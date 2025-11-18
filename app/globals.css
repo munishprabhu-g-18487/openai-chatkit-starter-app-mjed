@@ -32,3 +32,6 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans);
 }
+#chatkit-container #chatkit-header .Q8u4H {
+  display: none !important;
+}
